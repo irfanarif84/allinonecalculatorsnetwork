@@ -1,0 +1,15 @@
+{
+  "name": "savings-interest-formulas",
+  "version": "1.0.0",
+  "description": "APY, compound interest and term deposit formulas in plain JavaScript, with tests and no dependencies.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["apy", "compound-interest", "term-deposit", "interest", "savings", "finance", "calculator"],
+  "homepage": "https://allinonecalculator.net/"
+}
