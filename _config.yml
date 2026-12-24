@@ -1,0 +1,64 @@
+title: All in One Calculator Docs
+description: Formulas, worked examples and limits for every calculator on All in One Calculator.
+
+plugins:
+  - jekyll-sitemap
+
+# Page descriptions live here so the Markdown files stay clean on GitHub.
+defaults:
+  - scope:
+      path: "docs/finance.md"
+    values:
+      description: "Formulas and worked examples for APY, compound interest, loan, mortgage, overtime, UK take-home pay, GST and VAT calculators."
+  - scope:
+      path: "docs/academic.md"
+    values:
+      description: "Formulas and worked examples for GPA, course grade, weighted grade and final exam calculators."
+  - scope:
+      path: "docs/construction.md"
+    values:
+      description: "Formulas and worked examples for concrete, gravel, square footage, cubic feet and roof pitch calculators."
+  - scope:
+      path: "docs/math.md"
+    values:
+      description: "Formulas and worked examples for percentage, average, standard deviation, z-score, LCM, GCF and volume calculators."
+  - scope:
+      path: "docs/date-time.md"
+    values:
+      description: "Formulas and worked examples for age, business days, date, hours, time card and military time calculators."
+  - scope:
+      path: "docs/everyday.md"
+    values:
+      description: "Formulas and worked examples for tip, percent off and discount calculators."
+  - scope:
+      path: "docs/index.md"
+    values:
+      description: "All 64 calculators on All in One Calculator, by topic, with links to formulas and live tools."
+  - scope:
+      path: "docs/how-to-use.md"
+    values:
+      description: "How to pick a calculator, enter numbers and check the result."
+  - scope:
+      path: "docs/accuracy.md"
+    values:
+      description: "How calculator results are checked and rounded, and why a bank or school may show another number."
+  - scope:
+      path: "docs/FAQ.md"
+    values:
+      description: "Answers about price, privacy, countries covered and reusing the formulas."
+  - scope:
+      path: "docs/website-pages.md"
+    values:
+      description: "Main pages, policies and common day counts on All in One Calculator."
+  - scope:
+      path: "docs/changelog.md"
+    values:
+      description: "Changes to the All in One Calculator documentation."
+  - scope:
+      path: "SUPPORT.md"
+    values:
+      description: "What to send when a calculator gives a wrong result."
+  - scope:
+      path: "SECURITY.md"
+    values:
+      description: "How to report a security problem privately."
