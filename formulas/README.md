@@ -1,6 +1,6 @@
 # Savings interest formulas: APY, compound interest and term deposits
 
-Small JavaScript functions for three savings calculations, with tests and no dependencies. They are adapted from the code behind the free calculators at [All in One Calculator](https://allinonecalculator.net/).
+Small JavaScript functions for three savings calculations, with tests and no dependencies. We adapted them from the code behind our free calculators at [All in One Calculator](https://allinonecalculator.net/).
 
 Rates are decimals everywhere: `0.05` means 5%. Invalid inputs throw a `RangeError`.
 

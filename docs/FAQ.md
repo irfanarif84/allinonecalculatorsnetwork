@@ -2,11 +2,11 @@
 
 ## Are the calculators free?
 
-Yes. There is no charge and no account. The website may be supported by advertising, which does not change any formula or result.
+Yes. We don't charge or ask for an account. Advertising may support the website, but it does not change any formula or result.
 
 ## Are the numbers I enter stored?
 
-The calculators run in your browser, and the site does not send or store the values you type. The website may use analytics for page visits; the [privacy policy](https://allinonecalculator.net/privacy) explains what is collected.
+No. The calculators run in your browser, and we do not receive or store the values you type. We may use analytics for page visits; our [privacy policy](https://allinonecalculator.net/privacy) explains what is collected.
 
 ## Can I use a result for a loan, tax or building decision?
 
@@ -22,4 +22,4 @@ The formulas are standard maths. For the code in this repository, check whether 
 
 ## How do I ask for a new calculator?
 
-Write to the team through the [contact page](https://allinonecalculator.net/contact) and describe the question you want it to answer.
+Write to us through the [contact page](https://allinonecalculator.net/contact) and describe the question you want it to answer.

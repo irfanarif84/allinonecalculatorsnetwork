@@ -1,6 +1,6 @@
 # Support
 
-For a problem with a live calculator, use the [contact page](https://allinonecalculator.net/contact) and send:
+For a problem with a live calculator, write to us on the [contact page](https://allinonecalculator.net/contact) and send:
 
 - the full address of the calculator
 - the numbers and options you entered
