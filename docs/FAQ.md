@@ -18,7 +18,7 @@ Most work in any currency you can select. Some follow local rules: GST for Austr
 
 ## Can I reuse the formulas?
 
-The formulas are standard maths. For the code in this repository, check whether a licence file is present before you reuse it.
+Yes. The formulas are standard maths, and our code in the `formulas` folder is under the [MIT licence](../formulas/LICENSE), so you can use it if you keep the copyright notice.
 
 ## How do I ask for a new calculator?
 

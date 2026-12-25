@@ -11,5 +11,6 @@
   },
   "engines": { "node": ">=20" },
   "keywords": ["apy", "compound-interest", "term-deposit", "interest", "savings", "finance", "calculator"],
-  "homepage": "https://allinonecalculator.net/"
+  "homepage": "https://allinonecalculator.net/",
+  "license": "MIT"
 }
