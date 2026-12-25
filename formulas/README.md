@@ -90,3 +90,7 @@ node examples/basic.js
 ```
 
 Found a wrong result? Open an issue with the inputs, the result you got and the result you expected.
+
+## Licence
+
+The code in this folder is under the [MIT licence](LICENSE).
