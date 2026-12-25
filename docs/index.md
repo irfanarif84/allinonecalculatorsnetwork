@@ -1,6 +1,6 @@
 # Index of all 64 calculators
 
-Each topic guide has the formula, an example and the limits. The table links go straight to the live tools on [All in One Calculator](https://allinonecalculator.net/).
+In each topic guide we give the formula, an example and the limits. The table links go straight to the live tools on [All in One Calculator](https://allinonecalculator.net/).
 
 ## Finance calculators
 

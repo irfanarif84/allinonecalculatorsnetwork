@@ -1,8 +1,8 @@
 # All in One Calculator: free online calculators and their formulas
 
-[All in One Calculator](https://allinonecalculator.net/) is a free website with 64 calculators for money, school, building, math, dates and everyday sums. This repository lists every one, with its formula, a worked example and what it leaves out.
+We run [All in One Calculator](https://allinonecalculator.net/), a free website with 64 calculators for money, school, building, math, dates and everyday sums. Here we list every one, with the formula we use, a worked example and what it leaves out.
 
-No account is needed, and the numbers you type into a calculator are not sent to the site's servers.
+You don't need an account, and the numbers you type into a calculator are not sent to our servers.
 
 ## Calculators by topic
 
@@ -51,10 +51,10 @@ No account is needed, and the numbers you type into a calculator are not sent to
 
 ## Formula code for developers
 
-The [formulas](formulas/) folder has JavaScript for APY, compound interest and term deposits, with tests and no dependencies.
+The [formulas](formulas/) folder has our JavaScript for APY, compound interest and term deposits, with tests and no dependencies.
 
 ## Found a wrong result?
 
 See [Support](SUPPORT.md) for what to send. Results are estimates for information only, not financial, tax, legal, engineering or academic advice; read the [disclaimer](https://allinonecalculator.net/disclaimer).
 
-This repository contains public documentation and sample formula code, not the website's source code.
+This repository contains public documentation and sample formula code, not our website's source code.
