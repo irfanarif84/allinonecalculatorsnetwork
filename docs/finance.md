@@ -1,6 +1,6 @@
 # Finance calculators: formulas and examples
 
-Savings, loans, pay and sales tax. Results are estimates before any fees or rules your bank, lender or employer adds. Open the live tools on the [finance calculators page](https://allinonecalculator.net/finance).
+Savings, loans, pay and sales tax. Results are estimates. Confirm rates and fees with your bank or lender, tax with the tax authority, and pay rules with your employer or local labor authority. Open the live tools on the [finance calculators page](https://allinonecalculator.net/finance).
 
 ## Savings and interest
 

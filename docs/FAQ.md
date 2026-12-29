@@ -6,7 +6,7 @@ Yes. We don't charge or ask for an account. Advertising may support the website,
 
 ## Are the numbers I enter stored?
 
-No. The calculators run in your browser, and we do not receive or store the values you type. We may use analytics for page visits; our [privacy policy](https://allinonecalculator.net/privacy) explains what is collected.
+No. The calculators run in your browser, and we do not receive or store the values you type. We use Google Analytics to see which pages are visited, and it can set cookies; our [privacy policy](https://allinonecalculator.net/privacy) explains what is collected.
 
 ## Can I use a result for a loan, tax or building decision?
 

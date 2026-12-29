@@ -87,7 +87,7 @@ In each topic guide we give the formula, an example and the limits. The table li
 | [Business days calculator](https://allinonecalculator.net/date-time/business-days-calculator) | Counts, adds or subtracts working days, with your own weekend days and holidays. |
 | [Date calculator](https://allinonecalculator.net/date-time/date-calculator) | Adds or subtracts years, months, weeks and days, or finds the time between two dates. |
 | [Days from today calculator](https://allinonecalculator.net/date-time/days-from-today-calculator) | Finds the date a number of days, weeks, months or years from today or ago. |
-| [Days left in the year](https://allinonecalculator.net/date-time/days-left-in-year) | Counts the days, weekdays, weeks and months left this year. |
+| [Days left in the year](https://allinonecalculator.net/date-time/days-left-in-year) | Counts the days, weekdays and weeks left this year, plus the days left in this month. |
 | [Weeks left in the year](https://allinonecalculator.net/date-time/weeks-left-in-year) | Counts the weeks left this year and shows the current week number. |
 | [Hours calculator](https://allinonecalculator.net/date-time/hours-calculator) | Works out hours for one shift, with an unpaid break and overnight times. |
 | [Time card calculator](https://allinonecalculator.net/date-time/time-card-calculator) | Totals weekly or biweekly hours from clock-in and clock-out times, with overtime hours. |

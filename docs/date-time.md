@@ -74,7 +74,7 @@ result = today ± days
 
 ### [Days left in the year](https://allinonecalculator.net/date-time/days-left-in-year)
 
-Counts the days, weekdays, weeks and months left this year.
+Counts the days, weekdays and weeks left this year, plus the days left in this month.
 
 ```text
 days left = December 31 - today
