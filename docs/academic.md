@@ -58,7 +58,7 @@ Finds the final exam score you need to finish the course with a target grade.
 needed = (target - current × (1 - w)) / w
 ```
 
-- **Example:** With 82 now and a final worth 30%, finishing on 86 needs 95.3 on the final.
-- **Keep in mind:** A result over 100 means the target is out of reach without extra credit.
+- **Example:** With 82 now and a final worth 30%, finishing on 86 needs 95.3% on the final.
+- **Keep in mind:** Enter every value as a percentage, so 340 out of 400 points is 85. A result over 100 means the target is out of reach without extra credit.
 
 [All calculators](index.md) · [How results are checked](accuracy.md)
